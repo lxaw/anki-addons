@@ -7,6 +7,7 @@ Small add-ons for [Anki](https://apps.ankiweb.net/). Each one is independent and
 | [Timebox Timer](timebox-timer/) | Work and break rounds with alerts | `1690639570` | [page](https://ankiweb.net/shared/info/1690639570) |
 | [Background Sounds](background-sounds/) | Noise, a lofi playlist and your own audio | `1822167509` | [page](https://ankiweb.net/shared/info/1822167509) |
 | [Calm Background](calm-background/) | Looping nature videos behind your cards | `1131307441` | [page](https://ankiweb.net/shared/info/1131307441) |
+| [Cards from Other Profiles](profile-library/) | Search another profile and copy its notes in, in study order | not on AnkiWeb | |
 
 To install one, open **Tools > Add-ons > Get Add-ons** in Anki, enter its code and restart Anki.
 
